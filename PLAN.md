@@ -11,7 +11,7 @@ Goal: serve `thinkingmachines/Inkling-2-Mini` from velox on one RTX 5090 faster 
 | Time to first content token | 0.04 s | ≤ 0.05 s (forced answer channel) |
 | `bench/quality.py` auto-graded | 7/9 (+ writing by reading) | ≥ 7/9 |
 | CUA `bench/bench_cua.py`, 1280 vision tokens | 14/14, 3.5 px, 0.25 s/step | 14/14, ≤ 0.25 s |
-| System One 8×50 candidates | ~1.1 s | < 1 s |
+| System One, `bench/bench_systemone.py` (daemon `bench/assets`: `rank_example_body_50.json`, `rank_real_p299_body.json`, 50 candidates each) | 0.15 s / 0.25 s cold | ≤ 0.15 s / ≤ 0.25 s, same top-5 |
 
 Every velox PR re-measures the 27B rows above; any regression blocks the merge.
 
@@ -32,6 +32,11 @@ Inkling forced no-reasoning: TTFC 0.047 s, 7/9; decode 140–310 tok/s by prompt
 - Drafter: DFlash2 2.71 tok/round (198.9 tok/s) vs the native DSpark 1.56 (147.8 tok/s) on
   TensorFold, same greedy outputs (`bench/drafter_accept.py`). Port DFlash2 first; Chinese prose
   accepts only ~2 tok/round, the case for a DSpine-class drafter later.
+- Phase 5 started (velox fd96552, `perf(inkling2)`): decode replays one CUDA graph per step;
+  warp-parallel routing, one-pass residual mixes, per-pair expert GEMVs. Greedy decode 89.9 tok/s
+  (from 17.7 with graphs alone), output and 564/571 agreement unchanged. Next per ncu: unembed is
+  0.69 ms/token in bf16 (→ FP8/NVFP4), ~2,900 kernels/token (fuse gates, norms, convs), attention
+  without a split over keys (slow at long context; 9.3k-token prefill 15.6 s), bf16 dense weights.
 
 ## Phases
 
