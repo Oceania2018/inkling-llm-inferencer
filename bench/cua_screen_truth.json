@@ -1,0 +1,160 @@
+{
+  "width": 1280,
+  "height": 800,
+  "elements": [
+    {
+      "label": "Edit菜单",
+      "bbox_px": [
+        68,
+        4,
+        114,
+        30
+      ],
+      "instruction": "点击顶部菜单栏的 Edit 菜单",
+      "size": "small"
+    },
+    {
+      "label": "关闭X",
+      "bbox_px": [
+        1244,
+        4,
+        1274,
+        30
+      ],
+      "instruction": "点击窗口右上角的关闭按钮 X",
+      "size": "small"
+    },
+    {
+      "label": "保存图标",
+      "bbox_px": [
+        16,
+        44,
+        56,
+        78
+      ],
+      "instruction": "点击工具栏上的保存图标",
+      "size": "small"
+    },
+    {
+      "label": "打开图标",
+      "bbox_px": [
+        64,
+        44,
+        104,
+        78
+      ],
+      "instruction": "点击工具栏上的打开图标",
+      "size": "small"
+    },
+    {
+      "label": "剪切图标",
+      "bbox_px": [
+        112,
+        44,
+        152,
+        78
+      ],
+      "instruction": "点击工具栏上的剪切图标",
+      "size": "small"
+    },
+    {
+      "label": "复制图标",
+      "bbox_px": [
+        160,
+        44,
+        200,
+        78
+      ],
+      "instruction": "点击工具栏上的复制图标",
+      "size": "small"
+    },
+    {
+      "label": "粘贴图标",
+      "bbox_px": [
+        208,
+        44,
+        248,
+        78
+      ],
+      "instruction": "点击工具栏上的粘贴图标",
+      "size": "small"
+    },
+    {
+      "label": "搜索框",
+      "bbox_px": [
+        1000,
+        44,
+        1230,
+        78
+      ],
+      "instruction": "点击顶部的搜索输入框",
+      "size": "medium"
+    },
+    {
+      "label": "Drafts项",
+      "bbox_px": [
+        8,
+        192,
+        232,
+        228
+      ],
+      "instruction": "在左侧边栏点击 Drafts 列表项",
+      "size": "medium"
+    },
+    {
+      "label": "Name输入框",
+      "bbox_px": [
+        420,
+        114,
+        820,
+        148
+      ],
+      "instruction": "点击 Name 输入框",
+      "size": "medium"
+    },
+    {
+      "label": "Email输入框",
+      "bbox_px": [
+        420,
+        170,
+        820,
+        204
+      ],
+      "instruction": "点击 Email 输入框",
+      "size": "medium"
+    },
+    {
+      "label": "订阅复选框",
+      "bbox_px": [
+        420,
+        234,
+        446,
+        260
+      ],
+      "instruction": "勾选 Subscribe 复选框",
+      "size": "small"
+    },
+    {
+      "label": "确定按钮",
+      "bbox_px": [
+        420,
+        700,
+        560,
+        744
+      ],
+      "instruction": "点击底部蓝色的『确定』按钮",
+      "size": "large"
+    },
+    {
+      "label": "取消按钮",
+      "bbox_px": [
+        580,
+        700,
+        700,
+        744
+      ],
+      "instruction": "点击『取消』按钮",
+      "size": "medium"
+    }
+  ]
+}

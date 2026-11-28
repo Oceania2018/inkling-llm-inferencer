@@ -1,0 +1,299 @@
+{
+  "summary": {
+    "tag": "ink-cua-asis",
+    "model": "Inkling-2-Mini",
+    "hit_rate": "10/14",
+    "hit_rate_pct": 71.4,
+    "by_size": {
+      "small": "7/8",
+      "medium": "2/5",
+      "large": "1/1"
+    },
+    "mean_center_err_px_on_hits": 11.7,
+    "mean_latency_s": 1.54
+  },
+  "results": [
+    {
+      "label": "Edit菜单",
+      "size": "small",
+      "instruction": "点击顶部菜单栏的 Edit 菜单",
+      "bbox_px": [
+        68,
+        4,
+        114,
+        30
+      ],
+      "pred_px": [
+        83,
+        14
+      ],
+      "hit": true,
+      "center_err_px": 8.2,
+      "latency_s": 8.13,
+      "raw": "{\"point_2d\":[65,18]}",
+      "reasoning_chars": 355,
+      "completion_tokens": 147
+    },
+    {
+      "label": "关闭X",
+      "size": "small",
+      "instruction": "点击窗口右上角的关闭按钮 X",
+      "bbox_px": [
+        1244,
+        4,
+        1274,
+        30
+      ],
+      "pred_px": [
+        1260,
+        13
+      ],
+      "hit": true,
+      "center_err_px": 4.2,
+      "latency_s": 0.85,
+      "raw": "{\"point_2d\":[984,16]}",
+      "reasoning_chars": 438,
+      "completion_tokens": 168
+    },
+    {
+      "label": "保存图标",
+      "size": "small",
+      "instruction": "点击工具栏上的保存图标",
+      "bbox_px": [
+        16,
+        44,
+        56,
+        78
+      ],
+      "pred_px": [
+        37,
+        60
+      ],
+      "hit": true,
+      "center_err_px": 1.5,
+      "latency_s": 1.31,
+      "raw": "{\"point_2d\":[29,75]}",
+      "reasoning_chars": 698,
+      "completion_tokens": 256
+    },
+    {
+      "label": "打开图标",
+      "size": "small",
+      "instruction": "点击工具栏上的打开图标",
+      "bbox_px": [
+        64,
+        44,
+        104,
+        78
+      ],
+      "pred_px": [
+        82,
+        62
+      ],
+      "hit": true,
+      "center_err_px": 2.2,
+      "latency_s": 0.57,
+      "raw": "{\"point_2d\":[64,77]}",
+      "reasoning_chars": 286,
+      "completion_tokens": 115
+    },
+    {
+      "label": "剪切图标",
+      "size": "small",
+      "instruction": "点击工具栏上的剪切图标",
+      "bbox_px": [
+        112,
+        44,
+        152,
+        78
+      ],
+      "pred_px": [
+        132,
+        57
+      ],
+      "hit": true,
+      "center_err_px": 4.2,
+      "latency_s": 0.93,
+      "raw": "{\"point_2d\":[103,71]}",
+      "reasoning_chars": 479,
+      "completion_tokens": 188
+    },
+    {
+      "label": "复制图标",
+      "size": "small",
+      "instruction": "点击工具栏上的复制图标",
+      "bbox_px": [
+        160,
+        44,
+        200,
+        78
+      ],
+      "pred_px": null,
+      "hit": false,
+      "center_err_px": null,
+      "latency_s": 1.34,
+      "raw": "",
+      "reasoning_chars": 786,
+      "completion_tokens": 256
+    },
+    {
+      "label": "粘贴图标",
+      "size": "small",
+      "instruction": "点击工具栏上的粘贴图标",
+      "bbox_px": [
+        208,
+        44,
+        248,
+        78
+      ],
+      "pred_px": [
+        227,
+        62
+      ],
+      "hit": true,
+      "center_err_px": 1.6,
+      "latency_s": 0.91,
+      "raw": "{\"point_2d\":[177,77]}",
+      "reasoning_chars": 477,
+      "completion_tokens": 183
+    },
+    {
+      "label": "搜索框",
+      "size": "medium",
+      "instruction": "点击顶部的搜索输入框",
+      "bbox_px": [
+        1000,
+        44,
+        1230,
+        78
+      ],
+      "pred_px": [
+        1115,
+        58
+      ],
+      "hit": true,
+      "center_err_px": 3.4,
+      "latency_s": 0.7,
+      "raw": "{\"point_2d\":[871,72]}",
+      "reasoning_chars": 356,
+      "completion_tokens": 134
+    },
+    {
+      "label": "Drafts项",
+      "size": "medium",
+      "instruction": "在左侧边栏点击 Drafts 列表项",
+      "bbox_px": [
+        8,
+        192,
+        232,
+        228
+      ],
+      "pred_px": [
+        33,
+        206
+      ],
+      "hit": true,
+      "center_err_px": 86.8,
+      "latency_s": 1.05,
+      "raw": "{\"point_2d\":[26,257]}",
+      "reasoning_chars": 501,
+      "completion_tokens": 188
+    },
+    {
+      "label": "Name输入框",
+      "size": "medium",
+      "instruction": "点击 Name 输入框",
+      "bbox_px": [
+        420,
+        114,
+        820,
+        148
+      ],
+      "pred_px": null,
+      "hit": false,
+      "center_err_px": null,
+      "latency_s": 1.17,
+      "raw": "",
+      "reasoning_chars": 746,
+      "completion_tokens": 256
+    },
+    {
+      "label": "Email输入框",
+      "size": "medium",
+      "instruction": "点击 Email 输入框",
+      "bbox_px": [
+        420,
+        170,
+        820,
+        204
+      ],
+      "pred_px": null,
+      "hit": false,
+      "center_err_px": null,
+      "latency_s": 1.35,
+      "raw": "",
+      "reasoning_chars": 835,
+      "completion_tokens": 256
+    },
+    {
+      "label": "订阅复选框",
+      "size": "small",
+      "instruction": "勾选 Subscribe 复选框",
+      "bbox_px": [
+        420,
+        234,
+        446,
+        260
+      ],
+      "pred_px": [
+        434,
+        249
+      ],
+      "hit": true,
+      "center_err_px": 2.0,
+      "latency_s": 0.83,
+      "raw": "{\"point_2d\":[339,311]}",
+      "reasoning_chars": 394,
+      "completion_tokens": 164
+    },
+    {
+      "label": "确定按钮",
+      "size": "large",
+      "instruction": "点击底部蓝色的『确定』按钮",
+      "bbox_px": [
+        420,
+        700,
+        560,
+        744
+      ],
+      "pred_px": [
+        493,
+        722
+      ],
+      "hit": true,
+      "center_err_px": 2.8,
+      "latency_s": 0.95,
+      "raw": "{\"point_2d\":[385,902]}",
+      "reasoning_chars": 476,
+      "completion_tokens": 180
+    },
+    {
+      "label": "取消按钮",
+      "size": "medium",
+      "instruction": "点击『取消』按钮",
+      "bbox_px": [
+        580,
+        700,
+        700,
+        744
+      ],
+      "pred_px": null,
+      "hit": false,
+      "center_err_px": null,
+      "latency_s": 1.52,
+      "raw": "",
+      "reasoning_chars": 891,
+      "completion_tokens": 256
+    }
+  ]
+}
