@@ -21,6 +21,18 @@ Inkling forced no-reasoning: TTFC 0.047 s, 7/9; decode 140–310 tok/s by prompt
 3.14 tokens/round. Per verify round ~13 ms vs a ~3 ms bandwidth floor (27B on velox: ~15 ms vs
 ~6.7 ms) — the headroom this port is after.
 
+## Status (2026-11-28)
+
+- Phase 1 done: contract in velox `docs/inkling2.md`, validated by `ref/inkling_ref.py` (564/571 vs
+  TensorFold exact, 100% on 1.5k / 9.3k-token prompts).
+- Phase 2 done on velox branch `feat/inkling2`: 8 `ink_*` ops (CPU oracle, portable CUDA,
+  conformance; selftest 866 passed / 0 failed) and `velox_models::inkling2` +
+  `velox inkling --check` → 564/571 on the GPU, identical to the PyTorch reference; one token at a
+  time matches 256-token chunks.
+- Drafter: DFlash2 2.71 tok/round (198.9 tok/s) vs the native DSpark 1.56 (147.8 tok/s) on
+  TensorFold, same greedy outputs (`bench/drafter_accept.py`). Port DFlash2 first; Chinese prose
+  accepts only ~2 tok/round, the case for a DSpine-class drafter later.
+
 ## Phases
 
 1. **Contract** — `velox-inferer/docs/inkling2.md` (done): the exact math from transformers.
